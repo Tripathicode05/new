@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818192597152",
+    "project_id": "greed-9838e",
+    "storage_bucket": "greed-9838e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818192597152:android:1ac5756302e2dae56e89c5",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-DKf6G2USMFUkL1ogoPlUY1YbfkxY3Uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
